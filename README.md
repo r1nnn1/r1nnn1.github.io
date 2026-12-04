@@ -1,19 +1,9 @@
 # Chinee T. Dela Peña — Portfolio
 
-A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript.
+Personal portfolio website showcasing academic background, technical skills, and selected work in Web and Mobile Applications.
 
-## Files
-- `index.html` — page structure and content
-- `style.css` — dark editorial visual design and responsive layout
-- `script.js` — mobile navigation, current year, and scroll-reveal interactions
-
-## Run locally
-Open `index.html` in a browser.
-
-## Publish with GitHub Pages
-1. Create a public repository named `r1nnn1.github.io`.
-2. Upload `index.html`, `style.css`, `script.js`, and `README.md` to the repository root.
-3. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-4. Wait for the deployment to finish, then visit `https://r1nnn1.github.io/`.
-
-Update the project descriptions and contact details as needed before sharing the site.
+## Structure
+- `index.html` — Main semantic markup with interactive Way2CCS phone showcase
+- `style.css` — Responsive dark-editorial styling, phone frame preview, and fullscreen lightbox
+- `script.js` — Mobile navigation toggle, scroll reveal animations, interactive phone carousel, and lightbox modal
+- `assets/way2ccs/` — Application screenshots for the Way2CCS indoor & campus wayfinding project
